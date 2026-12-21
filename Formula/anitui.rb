@@ -1,8 +1,8 @@
 class Anitui < Formula
   desc "Animated anime terminal companion for IINA"
   homepage "https://github.com/lucentxo/AniTUI"
-  url "https://github.com/lucentxo/AniTUI/releases/download/v0.1.0/anitui-macos-universal.tar.gz"
-  sha256 "1917f674bbc16c1c26e415ffd0f2755c20d01728a7c3bc314884f1a0ebab9d5a"
+  url "https://github.com/lucentxo/AniTUI/releases/download/v0.2.0/anitui-macos-universal.tar.gz"
+  sha256 "cece8faa12fab1ad8ae04aa6806443f0ecf5195235bb5312f0adc6f6a08028e6"
   license "GPL-3.0-or-later"
 
   depends_on :macos
